@@ -1,8 +1,11 @@
 # Formstead
 
-Formstead is developing a self-hosted backend for forms on static sites and web apps. The plan is a standalone PHP application for shared hosting. Install it from a ZIP through a web installer, connect your own forms, and manage submissions in a private inbox on your server.
+Formstead is a self-hosted inbox for forms on static sites and web apps. It runs as a standalone PHP application on shared hosting. Install it from a ZIP through the web installer, connect your own forms, and manage submissions in a private inbox on your server.
 
-## WordPress plugin
+- [Formstead repository](https://github.com/formstead/formstead)
+- [Formstead v0.1.0 release and downloads](https://github.com/formstead/formstead/releases/tag/v0.1.0)
+
+## Archived WordPress plugin
 
 The original Formstead plugin receives submissions from external sites and stores them in an existing WordPress installation. Development of the plugin has ended. The source, documentation, and release downloads remain available.
 
